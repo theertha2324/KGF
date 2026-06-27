@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rocky Bhai | The Emperor of KGF</title>
+  <meta name="description" content="Official portfolio of Rocky Bhai, the ruler of Kolar Gold Fields, CEO of India, and the monster who conquered the gold empire. Explore his journey, achievements, love life with Reena Desai, and mine gold.">
+  <!-- Fonts: Google Fonts Cinzel, Cinzel Decorative, and Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700;900&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Audio Element for Dramatic Theme (Optional fallback) -->
+  <audio id="bg-music" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Spark Particle Background -->
+  <canvas id="sparks-canvas"></canvas>
+
+  <!-- Gold Glow overlay -->
+  <div class="glow-overlay"></div>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="logo">K.G.F</div>
+    <nav>
+      <a href="#hero">Empire</a>
+      <a href="#promise">The Promise</a>
+      <a href="#timeline">Journey</a>
+      <a href="#reena">The Queen</a>
+      <a href="#stats">Arsenal</a>
+      <a href="#soundboard">Dialogues</a>
+      <a href="#goldmine">Narachi Mine</a>
+      <a href="#contact">Enquire</a>
+    </nav>
+    <button id="bg-music-toggle" class="btn-gold-outline" aria-label="Toggle Background Music">
+      <span>PLAY THEME</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <h2 class="sub-heading">SALAAM ROCKY BHAI</h2>
+        <h1 class="main-heading">ROCKY BHAI</h1>
+        <p class="tagline">"Gangsters come with a group... A Monster comes alone."</p>
+        <div class="status-badge">
+          <span class="badge-label">CURRENT STATUS:</span>
+          <span id="hero-status" class="badge-value">Bombay Street Fighter</span>
+        </div>
+        <div class="cta-group">
+          <a href="#goldmine" class="btn-gold">MINE GOLD WITH ROCKY</a>
+          <a href="#timeline" class="btn-dark">EXPLORE THE EMPIRE</a>
+        </div>
+      </div>
+      <div class="hero-overlay-text">EL DORADO</div>
+    </section>
+
+    <!-- THE MOTHER'S PROMISE -->
+    <section id="promise" class="promise-section">
+      <div class="container">
+        <div class="promise-card">
+          <div class="quote-icon">“</div>
+          <p class="promise-text">
+            "If you live, live like a king. When you die, you must be the richest man on the earth."
+          </p>
+          <div class="promise-author">— Namma Mariamma (Rocky's Mother)</div>
+          <div class="promise-declaration">
+            Rocky did not build his empire for greed. He built it to fulfill a promise to the woman who gave him life.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY / TIMELINE -->
+    <section id="timeline" class="timeline-section">
+      <div class="container">
+        <h2 class="section-title">THE METEORIC RISE</h2>
+        <div class="timeline">
+          
+          <div class="timeline-item left">
+            <div class="timeline-badge">1</div>
+            <div class="timeline-content">
+              <h3>BOMBAY</h3>
+              <span class="timeline-date">The Awakening</span>
+              <p>Arrived as a penniless orphan. Learned that power is the only currency. Built a reputation as a fierce, unstoppable fighter. Stated: <em>"If you think you are bad, I am your dad."</em></p>
+            </div>
+          </div>
+
+          <div class="timeline-item right">
+            <div class="timeline-badge">2</div>
+            <div class="timeline-content">
+              <h3>INFILTRATING NARACHI</h3>
+              <span class="timeline-date">The Infiltration</span>
+              <p>Entered the hellhole of Kolar Gold Fields disguised as a laborer. Observed the brutal tyranny of Garuda. Instilled hope in the hearts of thousands of slaves.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item left">
+            <div class="timeline-badge">3</div>
+            <div class="timeline-content">
+              <h3>THE FALL OF GARUDA</h3>
+              <span class="timeline-date">The Liberation</span>
+              <p>Beheaded the tyrant Garuda inside the temple, claiming Narachi. The slaves rose up, declaring Rocky as their savior and their King. The KGF reign began.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item right">
+            <div class="timeline-badge">4</div>
+            <div class="timeline-content">
+              <h3>THE EMPEROR OF KGF</h3>
+              <span class="timeline-date">Chapter 2 Dominance</span>
+              <p>Rebuilt KGF into a fortress. Declared war on local lords, global mafia (Inayat Khalil), and the Prime Minister of India (Ramika Sen). Established total control over the nation's gold supply.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- LOVE LIFE SECTION: REENA DESAI -->
+    <section id="reena" class="reena-section">
+      <div class="container">
+        <div class="reena-grid">
+          <div class="reena-image-container">
+            <div class="reena-glow-frame">
+              <div class="reena-placeholder">
+                <span class="heart-icon">♥</span>
+                <h3>REENA DESAI</h3>
+                <p class="reena-role">The Queen of KGF</p>
+              </div>
+            </div>
+          </div>
+          <div class="reena-content">
+            <h2 class="section-title left-align">THE QUEEN'S REIGN</h2>
+            <h3 class="reena-heading">Love Amidst the Gold Dust</h3>
+            <p>
+              Reena Desai, the daughter of the powerful politician Kamal, was initially brought to KGF as Rocky's captive. She despised his arrogance and brutal lifestyle. However, behind the ruthless exterior, she discovered a man of fierce loyalty, protective warmth, and deep respect.
+            </p>
+            <blockquote class="reena-quote">
+              "I don't offer you safety, Reena. I offer you the world. When you walk, the empire will bow."
+            </blockquote>
+            <p>
+              Her transition from captive to the official Queen of Kolar Gold Fields marked the gentlest side of the Monster. In a world defined by bullets and blood, Reena was Rocky's only vulnerability and his ultimate peace. Their love culminated in a royal wedding at KGF, establishing her as the sole owner of the Emperor's heart.
+            </p>
+            <div class="love-milestones">
+              <div class="milestone">
+                <span class="milestone-title">Captured Hearts</span>
+                <span class="milestone-desc">From high-society captive to KGF Queen.</span>
+              </div>
+              <div class="milestone">
+                <span class="milestone-title">The Royal Wedding</span>
+                <span class="milestone-desc">Married Rocky amidst thousands of celebrating subjects.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS / ARSENAL -->
+    <section id="stats" class="stats-section">
+      <div class="container">
+        <h2 class="section-title">THE MONSTER'S ARSENAL</h2>
+        <div class="stats-grid">
+          
+          <div class="stat-card">
+            <div class="stat-icon">⚒</div>
+            <h3>Courage</h3>
+            <div class="progress-bar-container">
+              <div class="progress-bar" style="width: 100%;"></div>
+            </div>
+            <span class="stat-percentage">100% (Unmatched)</span>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">⚔</div>
+            <h3>Tactical Warfare</h3>
+            <div class="progress-bar-container">
+              <div class="progress-bar" style="width: 98%;"></div>
+            </div>
+            <span class="stat-percentage">98% (Mastermind)</span>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">⚡</div>
+            <h3>Fear Factor</h3>
+            <div class="progress-bar-container">
+              <div class="progress-bar" style="style: width: 100%;"></div>
+            </div>
+            <span class="stat-percentage">100% (Adheera Approved)</span>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">💰</div>
+            <h3>Gold Reserves</h3>
+            <div class="progress-bar-container">
+              <div class="progress-bar" style="width: 95%;"></div>
+            </div>
+            <span class="stat-percentage">95% (El Dorado Owner)</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DIALOGUE SOUNDBOARD / QUOTE SHAKER -->
+    <section id="soundboard" class="soundboard-section">
+      <div class="container">
+        <h2 class="section-title">DECLARATIONS OF THE EMPEROR</h2>
+        <p class="section-desc">Click any quote below to hear/feel the impact of Rocky Bhai's words.</p>
+        <div class="quotes-grid">
+          
+          <div class="quote-card" data-dialogue="violence">
+            <p class="dialogue-text">"Violence... Violence... Violence! I don't like it. I avoid. But, Violence likes me! I can't avoid!"</p>
+            <span class="click-to-hear">ACTIVATE ECHO</span>
+          </div>
+
+          <div class="quote-card" data-dialogue="bad">
+            <p class="dialogue-text">"If you think you are bad... I am your dad!"</p>
+            <span class="click-to-hear">ACTIVATE ECHO</span>
+          </div>
+
+          <div class="quote-card" data-dialogue="gang">
+            <p class="dialogue-text">"Gangsters come with a gang... A monster comes alone!"</p>
+            <span class="click-to-hear">ACTIVATE ECHO</span>
+          </div>
+
+          <div class="quote-card" data-dialogue="promise">
+            <p class="dialogue-text">"Duniya me sabse bada yodha maa hoti hai!"</p>
+            <span class="click-to-hear">ACTIVATE ECHO</span>
+          </div>
+
+        </div>
+        <div id="speech-indicator" class="speech-indicator hidden">
+          <div class="wave-container">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+          </div>
+          <span id="speech-text">Speaking...</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- NARACHI GOLD MINE MINI-GAME -->
+    <section id="goldmine" class="goldmine-section">
+      <div class="container">
+        <h2 class="section-title">THE NARACHI GOLD MINE</h2>
+        <p class="section-desc">Help Rocky Bhai mine gold to fund the empire. Click the Golden Nugget to rise from a street fighter to the CEO of India!</p>
+        
+        <div class="game-container">
+          <div class="game-stats">
+            <div class="game-stat">
+              <span class="stat-label">GOLD MINED:</span>
+              <span id="gold-counter" class="stat-val">0.00</span> <span class="gold-unit">TONNES</span>
+            </div>
+            <div class="game-stat">
+              <span class="stat-label">CURRENT RANK:</span>
+              <span id="rocky-rank" class="stat-val-rank">Bombay Street Fighter</span>
+            </div>
+          </div>
+
+          <div class="mine-area">
+            <div id="gold-nugget" class="gold-nugget" role="button" aria-label="Mine Gold">
+              <span class="hammer-icon">⚒</span>
+            </div>
+          </div>
+
+          <div class="game-message-container">
+            <p id="game-message">"Start mining to build the empire!"</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM: ENQUIRE THE EMPIRE -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <h2 class="section-title">ENQUIRE THE EMPIRE</h2>
+          <p class="contact-desc">Do you have a deal of gold, or are you representing the Government? Submit your proposal at your own risk.</p>
+          
+          <form id="empire-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Proposal received. If it lacks gold, expect a visit.');">
+            <div class="form-group">
+              <label for="sender-name">YOUR IDENTITY</label>
+              <input type="text" id="sender-name" placeholder="e.g. Inayat Khalil, Ramika Sen, or Ally" required>
+            </div>
+            <div class="form-group">
+              <label for="sender-purpose">NATURE OF PROPOSAL</label>
+              <select id="sender-purpose">
+                <option value="alliance">Offer Alliance / Partnership</option>
+                <option value="tribute">Pay Gold Tribute</option>
+                <option value="threat">Declare War (Not Recommended)</option>
+                <option value="reena">Message for the Queen Reena</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="sender-message">PROPOSAL DETAILS</label>
+              <textarea id="sender-message" rows="4" placeholder="Detail your offering..." required></textarea>
+            </div>
+            <button type="submit" class="btn-gold-block">SUBMIT TO EL DORADO</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">K.G.F</div>
+      <p class="copyright">© 1981 - 2026 Narachi Empire. All rights reserved. Created for the legend Rocky Bhai.</p>
+      <p class="disclaimer">Disclaimer: Rocky Bhai and Reena Desai are fictional characters from the movie K.G.F (Chapter 1 & 2) produced by Hombale Films.</p>
+    </div>
+  </footer>
+
+  <script src="./main.js" type="module"></script>
+</body>
+</html>
